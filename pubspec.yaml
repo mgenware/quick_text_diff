@@ -1,11 +1,11 @@
 name: quick_text_diff
 description: "An opinionated, selectable, side-by-side text diff for Flutter."
-version: 1.2.0
+version: 2.0.0
 homepage: https://github.com/mgenware/quick_text_diff
 
 environment:
   sdk: ^3.13.7
-  flutter: ">=3.27.0"
+  flutter: ">=3.47.0"
 
 dependencies:
   diff_match_patch: ^0.4.1

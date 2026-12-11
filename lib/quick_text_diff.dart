@@ -4,7 +4,7 @@ import 'dart:math' as math;
 
 import 'package:diff_match_patch/diff_match_patch.dart' as engine;
 import 'package:diffutil_dart/diffutil.dart' as sequence;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A changed fragment of a line, or an unchanged fragment within a replacement.
 @immutable
